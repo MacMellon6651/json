@@ -1,6 +1,6 @@
 {
   "version": "2.2.2",
-  "lastUpdate": "2026-12-20",
+  "lastUpdate": "2026-12-21",
   "deviceProfiles": [
   {"id":"vgn_dragonfly_f1_wired","name":"VGN Dragonfly F1","vid":"0x3554","pid":"0xF505","board":"arduino:avr:leonardo","firmware":"PHBS_HID","protocol":"PHBS_HID_V1","featureReportId":2,"featureReportSize":64,"enabled":true},
   {"id":"vgn_dragonfly_f1_wireless","name":"VGN Dragonfly F1","vid":"0x3554","pid":"0xF58A","board":"arduino:avr:leonardo","firmware":"PHBS_HID","protocol":"PHBS_HID_V1","featureReportId":2,"featureReportSize":64,"enabled":true},
