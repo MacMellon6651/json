@@ -1,6 +1,6 @@
 {
-  "version": "2.2.0",
-  "lastUpdate": "2026-12-16",
+  "version": "2.2.1",
+  "lastUpdate": "2026-12-20",
   "deviceProfiles": [
   {"id":"vgn_dragonfly_f1_wired","name":"VGN Dragonfly F1","vid":"0x3554","pid":"0xF505","board":"arduino:avr:leonardo","firmware":"PHBS_HID","protocol":"PHBS_HID_V1","featureReportId":2,"featureReportSize":64,"enabled":true},
   {"id":"vgn_dragonfly_f1_wireless","name":"VGN Dragonfly F1","vid":"0x3554","pid":"0xF58A","board":"arduino:avr:leonardo","firmware":"PHBS_HID","protocol":"PHBS_HID_V1","featureReportId":2,"featureReportSize":64,"enabled":true},
@@ -117,7 +117,7 @@
     "Valkyrie": [0, 24, 20, 0, 17, 500, 0, 18, 500, 0, 18, 500, -1, 19, 500],
     "Vigil": [0, 22, 30, 0, 19, 300, -1, 20, 500, -1, 21, 1700],
     "Wamai": [0, 23, 40, 0, 18, 500, 1, 19, 500, 1, 20, 500, 0, 19, 500, 0, 22, 400],
-    "Warden": [0, 24, 20, 0, 17, 500, 0, 18, 500, 0, 18, 500, -1, 19, 500],
+    "Warden": [0, 26, 30, 0, 18, 600, 0, 20, 300, 1, 21, 500, 0, 21, 1600],
     "Ying": [0, 38, 60, -1, 29, 300, -1, 30, 450, 0, 32, 1800, 2, 36, 4700],
     "Zero": [0, 51, 40, -1, 40, 200, -1, 42, 700, -1, 45, 350, 0, 47, 500],
     "Zofia": [0, 56, 50, 1, 36, 600, 1, 37, 500, -1, 40, 600, 0, 42, 600]
@@ -197,7 +197,7 @@
     "Valkyrie": { "name": "MPX", "scope": "1x", "muzzle": "compensator", "grip": "angled grip" },
     "Vigil": { "name": "K1A", "scope": "1x", "muzzle": "compensator", "grip": "angled grip" },
     "Wamai": { "name": "AUG A2", "scope": "1x", "muzzle": "compensator", "grip": "" },
-    "Warden": { "name": "MPX", "scope": "1x", "muzzle": "compensator", "grip": "angled grip" },
+    "Warden": { "name": "MBZ-19", "scope": "1x", "muzzle": "compensator", "grip": "angled grip" },
     "Ying": { "name": "T-95 LSW", "scope": "2.5x", "muzzle": "compensator", "grip": "angled grip" },
     "Zero": { "name": "SC3000K", "scope": "2.5x", "muzzle": "compensator", "grip": "angled grip" },
     "Zofia": { "name": "M762", "scope": "2.5x", "muzzle": "compensator", "grip": "angled grip" }
